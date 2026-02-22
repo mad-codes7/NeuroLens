@@ -5,6 +5,8 @@ import os
 import cv2
 import joblib
 import traceback
+from dotenv import load_dotenv
+load_dotenv()
 
 # ML imports are optional if not available in your environment
 try:
@@ -22,8 +24,7 @@ try:
 except Exception:
     genai = None
 
-# Hardcoded keys (left as you requested)
-GEMINI_API_KEY = "AIzaSyA7Z4SakhgJA-1pxurCQAa-EIswY-Vj3es"
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 
 # Globals
 face_model = None
