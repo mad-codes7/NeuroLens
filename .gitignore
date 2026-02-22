@@ -1,0 +1,45 @@
+# Virtual environment
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ML Models (large formats — uncomment if needed)
+# *.pkl
+# *.pt
+# *.pth
+# *.onnx
+
+# Datasets
+dataset/
+ravdess_dataset/
+
+# Uploads & generated files
+static/uploads/
+static/frames/
+static/audio/
+static/ai_audio/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Misc
+*.log

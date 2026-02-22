@@ -1,0 +1,79 @@
+In the RAVDESS (Ryerson Audio-Visual Database of Emotional Speech and Song) dataset, the naming of audio files follows a systematic 7-part numerical identifier. Each part of the filename provides specific information about the audio clip.
+
+
+The filename is structured as a series of hyphen-separated, two-digit numbers: XX-XX-XX-XX-XX-XX-XX.wav. Here's a breakdown of what each part represents:
+
+Filename Structure: A Detailed Breakdown
+Let's take an example filename: 03-01-04-02-02-01-12.wav
+
+Part 1: Modality
+
+01 = Full Audio-Visual (the complete video with audio)
+
+02 = Video-Only (the video without audio)
+
+03 = Audio-Only (only the audio track)
+
+In our example, 03 indicates it's an audio-only file.
+
+Part 2: Vocal Channel
+
+01 = Speech
+
+02 = Song
+
+In our example, 01 signifies that the content is speech.
+
+Part 3: Emotion
+
+01 = Neutral
+
+02 = Calm
+
+03 = Happy
+
+04 = Sad
+
+05 = Angry
+
+06 = Fearful
+
+07 = Disgust
+
+08 = Surprised
+
+In our example, 04 denotes a sad emotion.
+
+Part 4: Emotional Intensity
+
+01 = Normal intensity
+
+02 = Strong intensity
+
+Note: The 'neutral' emotion only has a 'normal' intensity.
+
+In our example, 02 indicates a strong emotional intensity.
+
+Part 5: Statement
+
+01 = "Kids are talking by the door"
+
+02 = "Dogs are sitting by the door"
+
+In our example, 02 means the actor is saying, "Dogs are sitting by the door."
+
+Part 6: Repetition
+
+01 = 1st repetition
+
+02 = 2nd repetition
+
+In our example, 01 signifies this is the first repetition of this particular combination of features.
+
+Part 7: Actor
+
+01 to 24 = The identification number of the actor.
+
+Odd-numbered actors are male, and even-numbered actors are female.
+
+In our example, 12 refers to the 12th actor, who is female.

@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>About – NeuroLens AI</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Outfit', sans-serif;
+            background: #FFF7ED;
+            margin: 0;
+            padding: 0;
+            color: #374151;
+        }
+
+        /* Navbar */
+        .nav {
+            background: white;
+            padding: 14px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+            position: sticky;
+            top: 0;
+            z-index: 50;
+        }
+
+        .nav .brand {
+            font-size: 24px;
+            font-weight: 800;
+            color: #EA580C;
+        }
+
+        .nav a {
+            color: #4B5563;
+            text-decoration: none;
+            font-weight: 600;
+            margin-left: 20px;
+            transition: .2s;
+        }
+
+        .nav a:hover {
+            color: #EA580C;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 80px 20px;
+            text-align: center;
+            background: linear-gradient(135deg, #FFF0E6, #FFE2CC);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            font-weight: 900;
+            color: #EA580C;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            max-width: 700px;
+            margin: auto;
+            color: #555;
+        }
+
+        .hero-btn {
+            margin-top: 25px;
+            display: inline-block;
+            padding: 14px 28px;
+            background: #EA580C;
+            color: white;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: .25s;
+        }
+
+        .hero-btn:hover {
+            background: #C2410C;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        /* Section Cards */
+        .section {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            margin-top: 35px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+            transition: .25s ease;
+        }
+
+        .section:hover {
+            transform: translateY(-4px);
+        }
+
+        h2 {
+            font-size: 28px;
+            font-weight: 800;
+            color: #1F2937;
+        }
+
+        p, li {
+            font-size: 17px;
+            line-height: 1.7;
+        }
+
+        ul {
+            margin-top: 10px;
+        }
+
+        /* Divider */
+        .divider {
+            height: 2px;
+            width: 100%;
+            background: #F3D0B5;
+            margin: 50px 0;
+            border-radius: 10px;
+        }
+
+        /* Icon title */
+        .icon-title {
+            font-size: 32px;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="nav">
+    <div class="brand">NeuroLens AI</div>
+    <div>
+        <a href="/">Home</a>
+        <a href="/analyze">Analyze</a>
+        <a href="/interview">Interview</a>
+        <a href="/about">About</a>
+    </div>
+</div>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Discover How NeuroLens Works</h1>
+    <p>
+        NeuroLens AI is an intelligent behavioral analysis and interview training system  
+        that blends **computer vision, speech processing, and personality modeling**  
+        to give you a complete professional performance report.
+    </p>
+    <a href="/analyze" class="hero-btn">Start Analysis</a>
+</div>
+
+<div class="container">
+
+    <!-- What is Neurolens -->
+    <div class="section">
+        <h2><span class="icon-title">🌟</span>What is NeuroLens?</h2>
+        <p>
+            NeuroLens is a multi-modal AI system that evaluates your **presentation, interview skills,  
+            confidence signals, and communication quality** using six core technologies:
+        </p>
+        <ul>
+            <li>Computer Vision (Facial emotion, posture, eye-gaze tracking)</li>
+            <li>Speech & Audio processing (MFCC-based emotion + Whisper transcription)</li>
+            <li>NLP Sentiment + Fluency scoring</li>
+            <li>OCEAN Personality estimation</li>
+            <li>Timeline-based behavioral feedback</li>
+            <li>AI-generated recommendations powered by Gemini</li>
+        </ul>
+    </div>
+
+    <!-- FACE -->
+    <div class="section">
+        <h2><span class="icon-title">🧠</span>1. Facial Emotion Recognition</h2>
+        <p>
+            Using a CNN trained on the FER-2013 dataset, NeuroLens classifies 7 emotions in real-time.
+            Each detected face goes through:
+        </p>
+        <ul>
+            <li>Face detection using OpenCV Haarcascade</li>
+            <li>Preprocessing: grayscale, resizing (48×48), normalization</li>
+            <li>CNN classification → emotion probability</li>
+            <li>Timeline segmentation (dominant emotion every 5 seconds)</li>
+        </ul>
+        <p>
+            This helps measure confidence, engagement, and non-verbal cues during interviews.
+        </p>
+    </div>
+
+    <!-- Voice -->
+    <div class="section">
+        <h2><span class="icon-title">🎙</span>2. Voice Emotion & Gender Detection</h2>
+        <p>
+            Audio is extracted using FFmpeg and converted into MFCC features that describe  
+            **tone, pitch, sharpness, timbre, and vocal clarity**.
+        </p>
+        <ul>
+            <li>40-MFCC audio signature extraction</li>
+            <li>CNN model predicts emotional tone</li>
+            <li>Secondary dense network predicts gender</li>
+        </ul>
+        <p>
+            Voice cues strongly influence perceived confidence.
+        </p>
+    </div>
+
+    <!-- Posture -->
+    <div class="section">
+        <h2><span class="icon-title">🧍</span>3. Posture & Body-Language Analysis</h2>
+        <p>
+            Using MediaPipe Pose, NeuroLens calculates:
+        </p>
+        <ul>
+            <li>Spine angle (leaning / upright)</li>
+            <li>Shoulder alignment</li>
+            <li>Forward-head posture</li>
+        </ul>
+        <p>
+            These determine whether you appear confident, stressed, or disengaged.
+        </p>
+    </div>
+
+    <!-- Eye Contact -->
+    <div class="section">
+        <h2><span class="icon-title">👁</span>4. Eye Contact Score</h2>
+        <p>
+            Eye contact is measured using:
+        </p>
+        <ul>
+            <li>Face visibility in each frame</li>
+            <li>Gaze direction approximation</li>
+        </ul>
+        <p>
+            The final **Eye-Contact Score** = (frames where face detected ÷ total analyzed frames) × 100%.
+        </p>
+    </div>
+
+    <!-- Speech -->
+    <div class="section">
+        <h2><span class="icon-title">🗣</span>5. Speech Analysis (Whisper + NLP)</h2>
+        <p>
+            Whisper ASR transcribes your speech, and NLP evaluates:
+        </p>
+        <ul>
+            <li>Words per minute (WPM)</li>
+            <li>Filler words (um, uh, like…)</li>
+            <li>Sentence polarity (positive / neutral / negative)</li>
+            <li>Clarity and coherence</li>
+        </ul>
+    </div>
+
+    <!-- OCEAN -->
+    <div class="section">
+        <h2><span class="icon-title">🔎</span>6. OCEAN Personality Modeling</h2>
+        <p>
+            NeuroLens derives personality traits using emotional, vocal, and posture signals:
+        </p>
+        <ul>
+            <li>Openness – creativity, enthusiasm, curiosity</li>
+            <li>Conscientiousness – structure, discipline</li>
+            <li>Extraversion – energy, positivity</li>
+            <li>Agreeableness – empathy, cooperation</li>
+            <li>Neuroticism – stress or anxiety indicators</li>
+        </ul>
+        <p>
+            The result is a **radar-style personality profile** included in your PDF report.
+        </p>
+    </div>
+
+    <!-- Report -->
+    <div class="section">
+        <h2><span class="icon-title">📊</span>7. Final AI-Generated Report</h2>
+        <p>The report includes:</p>
+        <ul>
+            <li>Emotion & posture percentages</li>
+            <li>Personality radar chart</li>
+            <li>Speech fluency insights</li>
+            <li>Eye-contact score</li>
+            <li>Gemini-powered recommendations</li>
+            <li>Full transcript of your interview</li>
+        </ul>
+        <p>
+            All data is combined to create a professionally formatted PDF.
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>
