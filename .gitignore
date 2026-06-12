@@ -25,10 +25,10 @@ dataset/
 ravdess_dataset/
 
 # Uploads & generated files
-static/uploads/
-static/frames/
-static/audio/
-static/ai_audio/
+app/static/uploads/
+app/static/frames/
+app/static/audio/
+app/static/ai_audio/
 
 # OS files
 .DS_Store
